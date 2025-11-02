@@ -1,0 +1,37 @@
+[build-system]
+requires = ["uv_build>=0.9.7,<0.10.0"]
+build-backend = "uv_build"
+
+[project]
+name = "evotensor"
+version = "0.0.0"
+description = "Evolutionary Computations with Tensors"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+authors = [
+    { name = "Tyler Hughes", email = "tylerhx111+git@proton.me" }
+]
+classifiers = [
+    "Development Status :: 1 - Planning",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+requires-python = ">=3.12"
+dependencies = [
+]
+
+[project.urls]
+source        = "https://github.com/tylerh111/evotensor"
+issues        = "https://github.com/tylerh111/evotensor/issues"
+changes       = "https://github.com/tylerh111/evotensor/blob/main/CHANGES.md"
+documentation = "https://evotensor.readthedocs.io"
